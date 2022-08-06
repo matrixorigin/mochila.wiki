@@ -1,0 +1,20 @@
+## August 2022 Log
+#### 8/3/2022: Setup
+- Set up conda environment
+- Installed R, GNUplot
+- Worked with SQLite in python, creating, updating, adding to SQL Table using queries
+- Took notes on SQLite cursor, format, functions, usage
+- Began working with DuckDB in python, opted to first focus on exploratory analytic tools(RStudio, GNUPlot) first
+
+#### 8/4/2022: Learning R
+- Learned R basic syntax, data types, functions, data frames, built in functions
+- Read about different tools used for data analytics, and why gnuplot is still a preferred tool even to this day
+- Explored using built in plotting functions and ggplot2 to parse datasets 
+- Practiced creating different graphs comparing attributes of the mtcars dataset, familiarize myself with analyzing and extracting data
+- Documented my experience using R as someone completely new to dedicated exploratory analytics
+
+#### 8/5/2022: Learning Gnuplot & RStudio
+- Installed RStudio
+- Learned the basics of Gnuplot, explored possibilities/extensions available
+- Compared RStudio and Gnuplot functionality in exploratory data analytics via downloaded business earning CSV
+- Started report on comparison between Gnuplot and Rstudio
