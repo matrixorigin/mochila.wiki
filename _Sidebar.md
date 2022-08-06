@@ -1,3 +1,3 @@
-### [Home](home)
-### [Log](Log-Directory)
+## [Home](home)
+## [Log](Log-Directory)
 - **[August Log](August-Log)**
