@@ -5,4 +5,4 @@
 
 [home]: https://github.com/matrixorigin/mochila/wiki/Home
 [log]: https://github.com/matrixorigin/mochila/wiki/Log-Directory
-[aug_log]: https://github.com/matrixorigin/mochila/wiki/Log-Directory
+[aug_log]: https://github.com/matrixorigin/mochila/wiki/August-Log
