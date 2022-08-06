@@ -18,3 +18,4 @@
 - Learned the basics of Gnuplot, explored possibilities/extensions available
 - Compared RStudio and Gnuplot functionality in exploratory data analytics via downloaded business earning CSV
 - Started report on comparison between Gnuplot and Rstudio
+- Created wiki pages/sidebar
