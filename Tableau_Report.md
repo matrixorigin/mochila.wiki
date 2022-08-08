@@ -25,8 +25,10 @@
 -   Uses keywords and names of categories to determine how to create graphs
 -   ****Figure out how it determines "profitability" is equal to "sum of profit". What if there is no column labeled profit?
 
+###
+
 -   Overall seems somewhat over-ideal, lots hinges on tons of aspects of data being available. What happens when NaN/invalids appear?
--   Takes a ton of experience to begin using effectively, moreso to keep track of profitability, such as data progresses
+-   Takes lots of experience to begin using effectively, moreso to keep track of profitability
 -   User must **know** what needs to be kept track of on the dashboards.
 -   Most likely makes experienced data analysts extremely efficient. For a inexperienced analyst, probably just create junk faster :D
--   Seems like a good tool to keep on top of businesses and detect any changes to adjust business tactics/direction, not so much a data analysis tool.
+-   Seems like a good tool to keep on top of businesses and detect any changes to adjust business tactics/direction, not so much a data analysis tool(but still better than excel and code based tools available today).
