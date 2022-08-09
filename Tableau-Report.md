@@ -11,14 +11,33 @@
 -   Excellent Integration with large number of data types
 
 ### What does Tableau not do?
--   IDK tbh but it seems like it does everything
--   Just Expensive
--   Does not automatically do anything, does not predict what you may want, everything tableau does it still because of you. It provides a ton of shortcuts, many extremely powerful(generated heat maps with geography in a single sentence)
--   Does too much? Due to the high number of features, it can be overwhelming for a new user. Every right click opens a whole list of options. A lot of abstraction that takes a lot of time to learn. Marks, Viz, Tooltips, 
+-   Tableau provides a ton of shortcuts, many extremely powerful(generated heat maps with geography in a single sentence), but user must still know what they want to extract
+-   Does too much? Due to the high number of features, it can be overwhelming for a new user. Every right click opens a whole list of options. 
+-   A lot of abstraction that takes a lot of time to learn. Marks, Viz, Tooltips, 
 
 ### Explain Data
 -   Helps the user leverage their expertise by uncovering hard to see relationships in data
--   Provides possible explanations for a mark (outliers, sample size, compared relative to other sample sizes)
+-   Click on a graph or a single bar/point in a graph, and it tells what values/attributes are higher or lower than other datapoints
+-   **It is important to understand what explain data can already do. It is the closest to assisted exploratory data analysis**
+<idtypes>
+
+-   **Extreme Values**
+    -   Identifies outliers that may be skewing data
+    -   Provides visualization of data after identified outliers are removed
+-   **Null Values**
+    -   Identifies if mark has higher than average number of null values
+-   **Number of Records**
+    -   When mark is correlated to sum of data
+    -   Identifies if mark has higher than average number of records
+-   **Average value of record**
+    -   Identifies when a higher average value is causing a higher sum
+-   **Contributing Single Value**
+    -   Identifies when an unvisualized dimension may be contributing to the sum
+    -   Most commonly indicates that the unvisualized dimension has correlation that is resulting in skewed data
+-   **Other Dimensions of Interest**
+    -   Identifies if any other dimensions are unusual compared to across all datasets(august forecast is identified as significantly different than forecast for all months)
+
+<\idtypes>
 
 ### Ask Data
 -   Ask Data provides natural language conversion to graphs
@@ -26,7 +45,6 @@
 -   ****Figure out how it determines "profitability" is equal to "sum of profit". What if there is no column labeled profit?
 
 ###
-
 -   Overall seems somewhat over-ideal, lots hinges on tons of aspects of data being available. What happens when NaN/invalids appear?
 -   Takes lots of experience to begin using effectively, moreso to keep track of profitability
 -   User must **know** what needs to be kept track of on the dashboards.
