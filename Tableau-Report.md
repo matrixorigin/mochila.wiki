@@ -19,7 +19,8 @@
 -   Helps the user leverage their expertise by uncovering hard to see relationships in data
 -   Click on a graph or a single bar/point in a graph, and it tells what values/attributes are higher or lower than other datapoints
 -   **It is important to understand what explain data can already do. It is the closest to assisted exploratory data analysis**
-<idtypes>
+<details>
+<summary>**Explanation Types**</summary>
 
 -   **Extreme Values**
     -   Identifies outliers that may be skewing data
@@ -37,7 +38,7 @@
 -   **Other Dimensions of Interest**
     -   Identifies if any other dimensions are unusual compared to across all datasets(august forecast is identified as significantly different than forecast for all months)
 
-<\idtypes>
+<\summary>
 
 ### Ask Data
 -   Ask Data provides natural language conversion to graphs
