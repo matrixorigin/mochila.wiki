@@ -16,7 +16,7 @@
 -   Examples used in videos were often very simple(revenue of clothes based on region, top buyers, top color in area X). Seemed somewhat overideal.
 
 ### Cost
--   5k per month for one company
+-   2-5k+ per month for one company
 -   Suitable for "a company of 100+ individuals"
 
 ### Setting up Looker from scratch
