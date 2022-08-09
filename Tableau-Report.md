@@ -20,7 +20,9 @@
 -   Click on a graph or a single bar/point in a graph, and it tells what values/attributes are higher or lower than other datapoints
 -   **It is important to understand what explain data can already do. It is the closest to assisted exploratory data analysis**
 <details>
-<summary>**Explanation Types**</summary>
+<summary> 
+
+**Explanation Types** </summary>
 
 -   **Extreme Values**
     -   Identifies outliers that may be skewing data
