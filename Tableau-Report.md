@@ -31,4 +31,4 @@
 -   Takes lots of experience to begin using effectively, moreso to keep track of profitability
 -   User must **know** what needs to be kept track of on the dashboards.
 -   Most likely makes experienced data analysts extremely efficient. For a inexperienced analyst, probably just create junk faster :D
--   Seems like a good tool to keep on top of businesses and detect any changes to adjust business tactics/direction, not so much a data analysis tool(but still better than excel and code based tools available today).
+-   Seems like a good tool to keep on top of businesses(especially extremely large ones) and detect any changes to adjust business tactics/direction, not so much a data analysis tool(but still better than excel and code based tools available today).
