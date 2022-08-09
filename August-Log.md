@@ -19,3 +19,14 @@
 - Compared RStudio and Gnuplot functionality in exploratory data analytics via downloaded business earning CSV
 - Started report on comparison between Gnuplot and Rstudio
 - Created wiki pages/sidebar
+
+#### 8/7/2022: Jupyter-Research
+- Installed RStudio Notebook, Jupyter
+- Examined differences, pros and cons of Jupyter vs JupyterLab
+- Played with importing CSVs and manipulating dataframes in Python and R with notebooks
+
+#### 8/8/2022: Jupyter, Spreadsheets vs Code, Tableau Research
+- Worked with importing and manipulating data in Jupyter with R and Python
+- Started and finished report on the use of notebooks in exploratory data analysis
+- Learned reason to use code vs spreadsheets, why both are non ideal for exploratory analysis
+- Researched the uses of Tableau, as well as drawbacks and limitations
