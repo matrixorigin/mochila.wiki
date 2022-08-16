@@ -11,3 +11,6 @@
 
 - **Report on Looker: Pros and Cons**
     - [Looker Report](Looker-Report)
+
+- **Report on Visualization Representation Algorithms**
+    - [Evaluation of Visualization Representation Algorithms Summary](Evaluation-of-Visual-Representation-Algorithms)
