@@ -43,9 +43,17 @@
 - Looked into Tableau table joining
 - Learning mySQL protocol for connecting to matrixone
 
+#### 8/17/2022: 
+- Worked on gathering and distilling ideas for main design
+- Began Reading Deepeye paper
+
 #### 8/18/2022: Read Deepeye
 - Reading through Deepeye paper
 
-#### 8/20/2022:
+#### 8/20/2022: Summarize Deepeye
 - Finished Reading and summarized deepeye paper
 - Collected and refined ideas for project
+
+#### 8/21/2022: Read and Summarize Data2Vis Paper
+- Wrote report on Data2Vis
+- Considered possible uses for findings on Data2Vis, language translations
