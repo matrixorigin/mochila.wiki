@@ -17,3 +17,6 @@
     
 - **Report on Deepeye**
     - [Deepeye Report](Deepeye-Report)
+
+- **Report on Data2Vis**
+    - [Data2Vis Report](Data2Vis-Report)
