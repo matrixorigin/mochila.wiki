@@ -30,3 +30,22 @@
 - Started and finished report on the use of notebooks in exploratory data analysis
 - Learned reason to use code vs spreadsheets, why both are non ideal for exploratory analysis
 - Researched the uses of Tableau, as well as drawbacks and limitations
+
+#### 8/15/2022: Reading UW Interactive Labs Papers
+- Watched Voyager video, looked through github
+- Skimmed Relevant Papers from 2022, 2021
+- Focused down on evaluation of visualization recommendation paper
+
+#### 8/16/2022: Summarize Visualization Recommendation Evaluation
+- Finished reading visualization recommendation evaluation paper
+- Skimmed through and gathered key concepts/other works that are worth looking into
+- Summarized context and evaluation methods/results
+- Looked into Tableau table joining
+- Learning mySQL protocol for connecting to matrixone
+
+#### 8/18/2022: Read Deepeye
+- Reading through Deepeye paper
+
+#### 8/20/2022:
+- Finished Reading and summarized deepeye paper
+- Collected and refined ideas for project

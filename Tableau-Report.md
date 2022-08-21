@@ -18,6 +18,7 @@
 -   A combination of complicated abstraction and a large number of features means that non analysts could have a hard time generating the data they want.
 -   Feels like excel, where there is a ton of potential hidden underneath, but accessing it takes a lot of time and commitment that sometimes people just do not have the effort to do
 -   Tableau has a 2 hour tutorial for getting started. Even then, I do not feel comfortable enough to plot my data in the best way that can uncover deeper relationships
+-   To relate tables, must manually go and create "relationships" between different data, no automatic relationships will be inferred
 
 ### Explain Data
 -   Helps the user leverage their expertise by uncovering hard to see relationships in data.
