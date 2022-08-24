@@ -57,3 +57,12 @@
 #### 8/21/2022: Read and Summarize Data2Vis Paper
 - Wrote report on Data2Vis
 - Considered possible uses for findings on Data2Vis, language translations
+
+#### 8/22/2022: Read CompassQL Paper
+- Read Compass QL paper
+- Created and navigated test directory with matrixone
+
+#### 8/23/2022: Read Voyager 2 Paper
+- Finished reading early CompassQL paper
+- Read through voyager2/CompassQL paper
+- Summarized how Voyager/CompassQL provide recommendations with wildcard system

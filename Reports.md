@@ -20,3 +20,6 @@
 
 - **Report on Data2Vis**
     - [Data2Vis Report](Data2Vis-Report)
+
+- **Report on how CompassQL works**
+    - [CompassQL Report](CompassQL-Report)
