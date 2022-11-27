@@ -66,3 +66,9 @@
 - Finished reading early CompassQL paper
 - Read through voyager2/CompassQL paper
 - Summarized how Voyager/CompassQL provide recommendations with wildcard system
+
+#### 8/26/2022: 4 hours
+#### 8/27/2022: 4 hours
+#### 8/28/2022: 1 hour
+#### 8/29/2022: 1 hour
+#### 8/31/2022: 2 hours
